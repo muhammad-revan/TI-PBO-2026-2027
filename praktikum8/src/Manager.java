@@ -6,6 +6,8 @@ public class Manager extends pegawai {
         System.out.println("2. Constructor Manager dijalankan");
         this.tunjanganjabatan = tunjanganjabatan;
     }
-
+    public void tampilkanRingkasan() {
+        System.out.println("Manager: " + nama); // ERROR jika private
+    }
 
 }
