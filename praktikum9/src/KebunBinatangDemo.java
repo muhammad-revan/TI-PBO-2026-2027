@@ -4,6 +4,7 @@ public class KebunBinatangDemo {
                 new Kucing("Milo"),
                 new Anjing("Rex"),
                 new Kucing("Oyen"),
+                new Bebek("wowo"),
         };
         for (Hewan h :daftarHewan){
             h.bersuara();
