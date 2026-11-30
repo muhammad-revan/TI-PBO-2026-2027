@@ -1,21 +1,23 @@
 public class HewanDemo {
     public static void main(String[] args) {
         Hewan[] daftar = {
-                new Kucing("milo"),
-                new Bebek("donal"),
-                new Elang("Garuda"),};
+                new Kucing("Milo"),
+                new Bebek("Donal"),
+                new Elang("Garuda"),
+                new pinguin("Pingu")
+        };
 
-        for (Hewan h :daftar){
+        for (Hewan h : daftar) {
             h.bersuara();
 
-            if (h instanceof BisaTerbang){
+            if (h instanceof BisaTerbang) {
                 BisaTerbang bt = (BisaTerbang) h;
                 bt.terbang();
             }
-            if(h instanceof BisaBerenang){
-                BisaBerenang bn = (BisaBerenang) h;
-                bn.berenang();
+            if (h instanceof BisaBerenang) {
+                ((BisaBerenang) h).berenang();
             }
+            System.out.println("---");
         }
     }
-    }
+}

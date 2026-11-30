@@ -1,8 +1,8 @@
 public class persegi extends BangunDatar {
     private double sisi;
 
-    public persegi( double sisi) {
-        super("persegi");
+    public persegi(double sisi) {
+        super("Persegi");
         this.sisi = sisi;
     }
 
